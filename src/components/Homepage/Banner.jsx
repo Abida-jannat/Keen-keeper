@@ -2,8 +2,8 @@ import { UserPlus } from "lucide-react";
 
 const Banner = () => {
   return (
-    <section className="bg-[#F7F9FC] py-16">
-      <div className="max-w-6xl mx-auto px-4 text-center">
+    <section className="bg-[#F7F9FC] max-w-7xl mx-auto px-4 py-12">
+      <div className="max-w-5xl mx-auto px-4 text-center">
 
         {/* Heading */}
         <h1 className="text-5xl font-bold text-[#1F2937]">

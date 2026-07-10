@@ -1,8 +1,6 @@
 import { Outlet } from "react-router-dom";
 import Navbar from "../components/shared/Navbar";
 import Footer from "../components/shared/Footer";
-import Banner from "../components/Homepage/Banner";
-
 
 
 const RootLayout = () => {
@@ -11,7 +9,7 @@ const RootLayout = () => {
             <Navbar></Navbar>
             <Outlet></Outlet>
             <Footer></Footer> 
-           <Banner></Banner>
+    
         
         </div>
     );

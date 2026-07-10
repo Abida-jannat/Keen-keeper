@@ -1,13 +1,21 @@
+import { Suspense } from "react";
 import Banner from "../../components/Homepage/Banner";
-import Navbar from "../../components/shared/Navbar";
 
-const homepage = () => {
-    return (
-        <div>
-            <Navbar></Navbar>
-            <Banner></Banner>
-        </div>
-    );
+import Friends from "../../components/friends/Friends";
+
+const friendPromise = fetch("/friends.json").then(res => res.json());
+
+const Homepage = () => {
+  return (
+    <>
+    
+      <Banner />
+
+      <Suspense fallback={<h2>Loading Friends...</h2>}>
+        <Friends friendPromise={friendPromise} />
+      </Suspense>
+    </>
+  );
 };
 
-export default homepage;
+export default Homepage;
