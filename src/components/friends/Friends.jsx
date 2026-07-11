@@ -53,7 +53,7 @@ const Friends = ({ friendPromise }) => {
                     ? "bg-red-500"
                     : friend.status === "almost due"
                     ? "bg-yellow-500"
-                    : "bg-green-600"
+                    : "bg-green-900"
                 }`}
               >
                 {friend.status}

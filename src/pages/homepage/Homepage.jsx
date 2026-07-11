@@ -10,6 +10,8 @@ const Homepage = () => {
     <>
     
       <Banner />
+      
+     
 
       <Suspense fallback={<h2>Loading Friends...</h2>}>
         <Friends friendPromise={friendPromise} />

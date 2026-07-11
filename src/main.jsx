@@ -13,6 +13,8 @@ import Timeline from "./pages/timeline/Timeline";
 import Stats from "./pages/stats/Stats";
 import ErrorPage from "./pages/errorpage/ErrorPage";
 
+
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -31,6 +33,8 @@ const router = createBrowserRouter([
         path: "stats",
         element: <Stats />,
       },
+      
+      
     ],
   },
 ]);
