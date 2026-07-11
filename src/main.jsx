@@ -12,7 +12,9 @@ import Homepage from "./pages/homepage/Homepage";
 import Timeline from "./pages/timeline/Timeline";
 import Stats from "./pages/stats/Stats";
 import ErrorPage from "./pages/errorpage/ErrorPage";
-
+import FriendDetail from "./components/friendDetails/FriendDetains";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 
 const router = createBrowserRouter([
@@ -33,6 +35,11 @@ const router = createBrowserRouter([
         path: "stats",
         element: <Stats />,
       },
+      {
+         path: "friends/:id",
+        element: <FriendDetail></FriendDetail>,
+          loader: () => fetch("/friends.json"),
+      }
       
       
     ],
@@ -42,5 +49,6 @@ const router = createBrowserRouter([
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <RouterProvider router={router} />
+    <ToastContainer />
   </StrictMode>
 );
