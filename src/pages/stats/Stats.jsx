@@ -46,7 +46,7 @@ const Stats = () => {
   ];
 
   return (
-    <section className="bg-[#F5F8FC] min-h-screen py-12">
+    <section className="bg-[#F5F8FC]  py-12">
       <div className="max-w-5xl mx-auto px-4">
 
         <h1 className="text-5xl font-bold mb-8">
