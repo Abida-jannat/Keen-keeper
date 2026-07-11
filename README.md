@@ -1,3 +1,27 @@
+Project Name:
+KeenKeeper
+
+Short Description:
+KeenKeeper is a relationship management web application that helps users maintain meaningful connections with friends. Users can view friend details, perform quick check-ins (Call, Text, or Video), track interaction history on a timeline, and analyze communication patterns through visual analytics.
+
+Technologies Used:
+React.js
+React Router DOM
+Tailwind CSS
+DaisyUI
+Recharts
+React Toastify
+Lucide React Icons
+LocalStorage (for data persistence)
+
+3 Key Features
+Friend Management – View and organize friend profiles with relationship details.
+Quick Check-Ins – Record Call, Text, or Video interactions and save them to the timeline.
+Friendship Analytics – Visualize communication patterns with interactive charts.
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
